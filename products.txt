@@ -1,0 +1,3 @@
+alicia en el pais,45000,jhon teniel,fantasia,100
+el resplandor,60000,stephen king,terror,123
+tokyo blues,70000,murakami,novela,195
